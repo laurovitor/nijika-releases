@@ -2,14 +2,14 @@
 
 Assistente gratuito em português para **League of Legends** no Windows. A Nijika acompanha a seleção de campeões, avisa sobre os objetivos por voz e reúne os resultados das partidas em que esteve com você.
 
-## Baixar o Nijika v0.6.2
+## Baixar o Nijika v0.6.3
 
 Para Windows 10 ou 11 de 64 bits com League of Legends instalado. Escolha uma opção.
 
 | Download | Como instalar |
 | --- | --- |
-| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.2/Nijika-v0.6.2-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
-| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.2/Nijika-v0.6.2-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
+| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.3/Nijika-v0.6.3-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
+| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.3/Nijika-v0.6.3-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
 
 Na primeira abertura, o Nijika baixa a voz automaticamente. São cerca de 367 MB. Depois, ela funciona sem internet.
 
@@ -19,13 +19,13 @@ A partir da **v0.6.2**, o Nijika verifica as atualizações ao abrir. Se houver 
 
 ## Da seleção ao fim da partida
 
-- **Escolhas e banimentos** seguem a ordem de preferência que você definir, geral ou por rota.
+- **Escolhas e Banimentos** usam primeiro a lista da rota e depois a geral. Sem campeões nas duas listas, você decide no jogo.
 - **Runas** permite preparar páginas para os campeões das suas listas. Você pode bloquear runas nas sugestões da IA e conferir a proposta antes de aplicar.
-- **Aceitar partida** usa o intervalo que você escolher.
+- **Configurações → Geral** reúne a escolha automática, o banimento, a aplicação das páginas salvas e o aceite de partida. Ajuste os tempos ao lado de cada ação.
 - **Jogadores** apresenta um resumo dos adversários durante o carregamento.
-- **Partida ao vivo** compara as rotas e apresenta opções de compra.
-- **Voz** traz avisos e dicas faladas em português.
-- **Estatísticas** reúne as partidas acompanhadas e permite pedir uma análise adicional.
+- **Partida ao vivo** exibe o placar e compara as rotas automaticamente quando o jogo começa. A IA pode sugerir compras, se você ativar essa opção.
+- **Configurações → Voz** permite ajustar o áudio e escolher se você quer ouvir o resumo dos adversários, os objetivos e os abates em sequência.
+- **Estatísticas** abre o relatório da última partida acompanhada. A análise é local e dispensa consultas de IA.
 
 ![Editor de runas por campeão e rota](imagens/runas.png)
 
