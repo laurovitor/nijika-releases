@@ -2,18 +2,20 @@
 
 Assistente gratuito em português para **League of Legends** no Windows. A Nijika acompanha a seleção de campeões, avisa sobre os objetivos por voz e reúne os resultados das partidas em que esteve com você.
 
-### [Baixar a versão mais recente](https://github.com/laurovitor/nijika-releases/releases/latest)
+## Baixar o Nijika v0.6.2
 
-![Painel da partida ao vivo](imagens/partida-ao-vivo.png)
+Para Windows 10 ou 11 de 64 bits com League of Legends instalado. Escolha uma opção.
 
-## Como instalar
+| Download | Como instalar |
+| --- | --- |
+| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.2/Nijika-v0.6.2-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
+| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.2/Nijika-v0.6.2-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
 
-- **Instalador** — baixe o arquivo `Nijika-v…-Setup.exe`, abra e siga as instruções. Você escolhe a pasta e os atalhos.
-- **Portátil** — baixe o arquivo `Nijika-v…-win64.zip`, extraia e abra `Nijika.exe`.
-
-Use Windows 10 ou 11 de 64 bits com o League of Legends instalado. Na primeira abertura, a voz é baixada automaticamente. São cerca de 367 MB. Depois, ela funciona sem internet.
+Na primeira abertura, o Nijika baixa a voz automaticamente. São cerca de 367 MB. Depois, ela funciona sem internet.
 
 A partir da **v0.6.2**, o Nijika verifica as atualizações ao abrir. Se houver uma nova versão, escolha **Atualizar agora** ou **Usar versão atual**. Se preferir esperar, ele perguntará de novo na próxima abertura. Quem usa a v0.6.1 precisa baixar esta atualização manualmente uma vez.
+
+![Tela de Jogadores aguardando a partida](imagens/partida-ao-vivo.png)
 
 ## Da seleção ao fim da partida
 
