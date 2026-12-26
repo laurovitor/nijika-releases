@@ -2,14 +2,14 @@
 
 Assistente gratuito em português para **League of Legends** no Windows. A Nijika acompanha a seleção de campeões, avisa sobre os objetivos por voz e reúne os resultados das partidas em que esteve com você.
 
-## Baixar o Nijika v0.6.3
+## Baixar o Nijika v0.6.4
 
 Para Windows 10 ou 11 de 64 bits com League of Legends instalado. Escolha uma opção.
 
 | Download | Como instalar |
 | --- | --- |
-| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.3/Nijika-v0.6.3-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
-| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.3/Nijika-v0.6.3-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
+| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.4/Nijika-v0.6.4-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
+| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.4/Nijika-v0.6.4-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
 
 Na primeira abertura, o Nijika baixa a voz automaticamente. São cerca de 367 MB. Depois, ela funciona sem internet.
 
@@ -21,7 +21,8 @@ A partir da **v0.6.2**, o Nijika verifica as atualizações ao abrir. Se houver 
 
 - **Escolhas e Banimentos** usam primeiro a lista da rota e depois a geral. Sem campeões nas duas listas, você decide no jogo.
 - **Runas** permite preparar páginas para os campeões das suas listas. Você pode bloquear runas nas sugestões da IA e conferir a proposta antes de aplicar.
-- **Configurações → Geral** reúne a escolha automática, o banimento, a aplicação das páginas salvas e o aceite de partida. Ajuste os tempos ao lado de cada ação.
+- Em **Runas → Feitiços**, escolha D e F por campeão e rota. Uma rota sem dupla própria usa a de Geral. Para aplicar ao confirmar o campeão, ative **Aplicar meus feitiços** em **Configurações → Geral**.
+- **Configurações → Geral** reúne a escolha automática, o banimento, a aplicação das runas e dos feitiços e o aceite de partida. Ajuste os tempos ao lado de cada ação.
 - **Jogadores** apresenta um resumo dos adversários durante o carregamento.
 - **Partida ao vivo** exibe o placar e compara as rotas automaticamente quando o jogo começa. A IA pode sugerir compras, se você ativar essa opção.
 - **Configurações → Voz** permite ajustar o áudio e escolher se você quer ouvir o resumo dos adversários, os objetivos e os abates em sequência.
