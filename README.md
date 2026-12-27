@@ -2,14 +2,14 @@
 
 Assistente gratuito em português para **League of Legends** no Windows. A Nijika acompanha a seleção de campeões, avisa sobre os objetivos por voz e reúne os resultados das partidas em que esteve com você.
 
-## Baixar o Nijika v0.6.5
+## Baixar o Nijika v0.6.7
 
 Para Windows 10 ou 11 de 64 bits com League of Legends instalado. Escolha uma opção.
 
 | Download | Como instalar |
 | --- | --- |
-| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.5/Nijika-v0.6.5-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
-| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.5/Nijika-v0.6.5-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
+| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.7/Nijika-v0.6.7-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
+| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.7/Nijika-v0.6.7-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
 
 Na primeira abertura, o Nijika baixa a voz automaticamente. São cerca de 367 MB. Depois, ela funciona sem internet.
 
@@ -25,9 +25,10 @@ A partir da **v0.6.2**, o Nijika verifica as atualizações ao abrir. Se houver 
 - **Configurações → Geral** reúne a escolha automática, o banimento, a aplicação das runas e dos feitiços e o aceite de partida. Ajuste os tempos ao lado de cada ação.
 - **Jogadores** busca o histórico dos cinco adversários e mostra as sequências disponíveis durante o carregamento.
 - **Partida ao vivo** exibe o placar e compara as rotas automaticamente quando o jogo começa.
-- Em **Configurações → IA**, ative **Lista de compras** para ver as sugestões na tela. Quando a Nijika reconhece uma peça comprada, mantém o item **Em construção** no topo e recalcula quanto falta.
-- **Configurações → Voz** permite ajustar o áudio e escolher se você quer ouvir o resumo dos adversários, os objetivos e os abates em sequência. As brincadeiras ficam para os momentos de vantagem. Se você tiver cinco mortes a mais que abates ou o time ficar 12 abates atrás, as falas automáticas param até o fim da partida.
-- **Estatísticas** abre o relatório da última partida acompanhada. A análise é local e dispensa consultas de IA.
+- Em **Configurações → IA**, ative **Lista de compras** para ver o motivo de cada sugestão. Quando um item adversário ajuda a explicar a escolha, o painel mostra quem o comprou e como a sugestão ajuda no confronto. A Nijika mantém a compra **Em construção** no topo e recalcula quanto falta.
+- Em **Configurações → Voz**, escolha os avisos de objetivos, sequências de abates e o resumo dos adversários. A velocidade inicial é 100% e o volume é 80%. Suas preferências são mantidas ao atualizar.
+- Em **Configurações → IA**, ative **Dicas por voz da Nijika** para ajustar o **Sarcasmo**. A barra vai de simpática a muito sarcástica e começa em 60%. As falas dão espaço umas às outras. Se o time ficar muito atrás por um período prolongado, a Nijika faz uma pausa até o placar se recuperar.
+- **Estatísticas** destaca seu KDA na partida acompanhada. No fim do relatório, compare os dois times posição por posição, com itens finais, participação nos abates, ouro, CS, dano e visão. A análise é local e dispensa consultas de IA.
 
 ![Editor de runas por campeão e rota](imagens/runas.png)
 
