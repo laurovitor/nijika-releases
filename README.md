@@ -2,14 +2,14 @@
 
 Assistente gratuito em português para **League of Legends** no Windows. A Nijika acompanha a seleção de campeões, avisa sobre os objetivos por voz e reúne os resultados das partidas em que esteve com você.
 
-## Baixar o Nijika v0.6.4
+## Baixar o Nijika v0.6.5
 
 Para Windows 10 ou 11 de 64 bits com League of Legends instalado. Escolha uma opção.
 
 | Download | Como instalar |
 | --- | --- |
-| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.4/Nijika-v0.6.4-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
-| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.4/Nijika-v0.6.4-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
+| **[Instalador para Windows](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.5/Nijika-v0.6.5-Setup.exe)** | Abra o instalador e escolha a pasta e os atalhos. |
+| **[ZIP portátil](https://github.com/laurovitor/nijika-releases/releases/download/v0.6.5/Nijika-v0.6.5-win64.zip)** | Extraia o ZIP e abra `Nijika.exe`. |
 
 Na primeira abertura, o Nijika baixa a voz automaticamente. São cerca de 367 MB. Depois, ela funciona sem internet.
 
@@ -23,12 +23,19 @@ A partir da **v0.6.2**, o Nijika verifica as atualizações ao abrir. Se houver 
 - **Runas** permite preparar páginas para os campeões das suas listas. Você pode bloquear runas nas sugestões da IA e conferir a proposta antes de aplicar.
 - Em **Runas → Feitiços**, escolha D e F por campeão e rota. Uma rota sem dupla própria usa a de Geral. Para aplicar ao confirmar o campeão, ative **Aplicar meus feitiços** em **Configurações → Geral**.
 - **Configurações → Geral** reúne a escolha automática, o banimento, a aplicação das runas e dos feitiços e o aceite de partida. Ajuste os tempos ao lado de cada ação.
-- **Jogadores** apresenta um resumo dos adversários durante o carregamento.
-- **Partida ao vivo** exibe o placar e compara as rotas automaticamente quando o jogo começa. A IA pode sugerir compras, se você ativar essa opção.
-- **Configurações → Voz** permite ajustar o áudio e escolher se você quer ouvir o resumo dos adversários, os objetivos e os abates em sequência.
+- **Jogadores** busca o histórico dos cinco adversários e mostra as sequências disponíveis durante o carregamento.
+- **Partida ao vivo** exibe o placar e compara as rotas automaticamente quando o jogo começa.
+- Em **Configurações → IA**, ative **Lista de compras** para ver as sugestões na tela. Quando a Nijika reconhece uma peça comprada, mantém o item **Em construção** no topo e recalcula quanto falta.
+- **Configurações → Voz** permite ajustar o áudio e escolher se você quer ouvir o resumo dos adversários, os objetivos e os abates em sequência. As brincadeiras ficam para os momentos de vantagem. Se você tiver cinco mortes a mais que abates ou o time ficar 12 abates atrás, as falas automáticas param até o fim da partida.
 - **Estatísticas** abre o relatório da última partida acompanhada. A análise é local e dispensa consultas de IA.
 
 ![Editor de runas por campeão e rota](imagens/runas.png)
+
+## Como usar no OBS
+
+1. Em **Configurações → OBS**, ative **Mostrar a Nijika no OBS** e clique em **Copiar link**. Guarde o endereço só para você.
+2. No OBS, adicione uma fonte **Navegador**, cole o link e defina **416 × 491**. A personagem aparece com fundo transparente.
+3. Se o OBS já captura a voz pelo áudio do computador, desative **Enviar a voz pela fonte** para evitar eco. Confira o resultado em **Testar voz e animação**.
 
 ## Antes de usar
 
